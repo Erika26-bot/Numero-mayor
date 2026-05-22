@@ -1,0 +1,43 @@
+body{
+background-color: #eee4e4;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+margin: 0;
+}
+
+h1{
+font-size: 24px;
+color: #333;
+margin-bottom: 25px;
+}
+
+.contenedor{
+    background-color: white; /* Cambiado a blanco para resaltar */
+    width: 320px;
+    padding: 30px;
+    border-radius: 16px;
+    margin: auto;
+    margin-top: 100px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08)}
+    
+input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px; /* Más espacio entre inputs */
+    border: 1px solid #e0e0e0; /* Borde sutil */
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+button{
+   width: 100%;
+    padding: 14px;
+    background-color: #2563eb; /* Un azul moderno y llamativo */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
